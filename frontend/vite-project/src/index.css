@@ -1,0 +1,149 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #f4f3f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f4f3f8;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Main container */
+.app {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+/* Buttons */
+button {
+  padding: 12px;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #5b21b6;
+}
+
+/* Contact list */
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+li {
+  padding: 12px;
+  margin: 10px 0;
+  background: #f4f3f8;
+  border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .app {
+    width: 95%;
+    padding: 15px;
+  }
+}
+
+.contact-list {
+  margin-top: 30px;
+}
+
+.contact-list h2 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.contact-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-item {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.5fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #f8f7fc;
+  border: 1px solid #e5e1ef;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.contact-item strong {
+  color: #7c3aed;
+}
+
+.contact-item button {
+  background: #dc2626;
+  padding: 8px 15px;
+}
+
+.contact-item button:hover {
+  background: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .contact-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+
+
+
